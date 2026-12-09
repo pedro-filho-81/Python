@@ -38,4 +38,9 @@ urlpatterns = [
     # no arquivo urls.py do aplicativo "livro" serão acessíveis a partir 
     # da URL /livro/ do projeto principal.
     path('livro/', include('livro.urls')),
+    # A terceira rota é para o aplicativo "usuarios", que é incluído usando
+    # a função include(). Isso significa que todas as URLs definidas
+    # no arquivo urls.py do aplicativo "usuarios" serão acessíveis a partir
+    # da URL /usuarios/ do projeto principal.
+    path('usuarios/', include('usuarios.urls')),
 ]
