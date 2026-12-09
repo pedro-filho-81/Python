@@ -41,6 +41,11 @@ INSTALLED_APPS = [
     # as funcionalidades do aplicativo "livro" dentro do projeto 
     # principal.
     'livro',
+    # Adicionando o aplicativo "usuarios" à lista de aplicativos
+    # instalados. Isso permite que o Django reconheça e utilize
+    # as funcionalidades do aplicativo "usuarios" dentro do projeto
+    # principal.
+    'usuarios'
 ]
 
 MIDDLEWARE = [
