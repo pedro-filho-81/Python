@@ -17,7 +17,6 @@ class Migration(migrations.Migration):
                 ('titulo', models.CharField(max_length=200)),
                 ('autor', models.CharField(max_length=100)),
                 ('co_autor', models.CharField(blank=True, max_length=100, null=True)),
-                ('ano_publicacao', models.IntegerField()),
                 ('data_cadastro', models.DateTimeField(auto_now_add=True)),
                 ('emprestado', models.BooleanField(default=False)),
                 ('nome_emprestado', models.CharField(blank=True, max_length=100, null=True)),
