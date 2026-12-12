@@ -30,7 +30,7 @@ from django.urls import path, include
 # Cada rota é definida usando a função path(), que mapeia 
 # uma URL para uma view específica. No exemplo acima, 
 # temos duas rotas definidas: A primeira rota é para o painel 
-# de administração do Django, que é acessível através da
+# de administração do Django, que é acessível através da URL /admin/.
 urlpatterns = [
     path('admin/', admin.site.urls),
     # A segunda rota é para o aplicativo "livro", que é incluído usando 
@@ -39,8 +39,6 @@ urlpatterns = [
     # da URL /livro/ do projeto principal.
     path('livro/', include('livro.urls')),
     # A terceira rota é para o aplicativo "usuarios", que é incluído usando
-    # a função include(). Isso significa que todas as URLs definidas
-    # no arquivo urls.py do aplicativo "usuarios" serão acessíveis a partir
-    # da URL /usuarios/ do projeto principal.
+    # a função include(). Identico ao que foi escrito para 'livro'.
     path('usuarios/', include('usuarios.urls')),
 ]
