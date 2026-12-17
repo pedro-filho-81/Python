@@ -9,10 +9,10 @@ quando ela é chamada
 '''
 
 # Exemplo de função com parâmetro.:
-print("Exemplo de função com parâmetros.")
-def my_function(nome): # (nome) é o parâmetro
-# imprime uma mensagem de saudação usando o parâmetro nome
-  print(f"Hello {nome}, você é bem-vindo(a)!  ")
+print("\nExemplo de função com parâmetros.")
+def my_function(nome, idade): # (nome e idade) são os parâmetros
+# imprime uma mensagem de saudação usando os parâmetros nome e idade
+  print(f"Hello {nome}, você tem {idade} anos")
 
 print('''def my_function(nome, idade): # (nome e idade) são os parâmetros
 # imprime uma mensagem de saudação usando os parâmetros nome e idade
@@ -20,8 +20,8 @@ print('''def my_function(nome, idade): # (nome e idade) são os parâmetros
 
 # Chamando a função com um argumento
 # Um ARGUMENTO é o valor real que é enviado à função quando ela é chamada
-print("Chamando a função com um argumento:")
-print("my_function('Emil', 25) # 'Emil' e 25 são os argumentos")
+print("\nChamando a função com um argumento:")
+print("my_function('Emil', 25) # 'Emil' e 25 são os argumentos\n")
 
 my_function("Emil", 25) # "Emil" e 25 são os argumentos
 my_function("Tobias", 30) # "Tobias" e 30 são os argumentos
