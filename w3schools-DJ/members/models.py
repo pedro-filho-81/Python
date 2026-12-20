@@ -25,4 +25,10 @@ class Member(models.Model):
     def __str__(self):
         # retorna o nome completo do membro concatenando first_name e last_name
         return f"{self.first_name} {self.last_name}"    
-    
+
+
+class Detail(models.Model):
+    '''
+        detalhe do membro    
+    '''
+    pass
