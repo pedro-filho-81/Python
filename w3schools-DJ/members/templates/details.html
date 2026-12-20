@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes</title>
+</head>
+<body>
+    <h1>Modelo de Detalhes</h1>
+
+    <p>Agora vamos adicionar uma página de Detalhes, 
+    <br>onde podemos listar mais detalhes sobre um membro específico.</p>
+
+    <!-- Adicionando Python ao HTML -->
+    <h1>{{ mymembers.first_name }} {{ mymembers.last_name }}</h1>
+
+    <p>Número do telefone: {{ mymembers.phone_number }}</p>
+    <p>Membro desde: {{ mymembers.join_date }}</p>
+
+    <p>De volta a  <a href="/members/">Members</a></p>
+</body>
+</html>
