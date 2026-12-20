@@ -1,16 +1,11 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Todos os Membros</title>
-</head>
-<body>
-    <h1>Todos os Membros</h1>
-    <ul>
-        {% for x in mymembers %}
-            <li>{{ x.first_name }} - {{ x.last_name }}</li>
-        {% endfor %}
-    </ul>
-</body>
-</html>
+{% extends "master.html" %}
+
+    {% block content %}
+        <ul>
+            {% for x in mymembers %}
+                <li><a href="details/{{ x.id }}">{{ x.first_name }} {{ x.last_name }}</a></li>
+            {% endfor %}
+        </ul>
+    {% endblock %}
+
+{% endblock %}
