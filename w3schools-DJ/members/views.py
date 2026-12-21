@@ -6,7 +6,6 @@ from django.template import loader
 # Cria a função members que retorna uma resposta HTTP 
 # com a mensagem "Hello, World!"
 # return HttpResponse("Hello, World!")
-
 # Cria a função members que renderiza o template 'all_members.html'
 def members(request):
     # Cria um objeto com todos os valores do modelo.mymembers Member
@@ -41,3 +40,11 @@ def details(request, id):
     }
     # Exibe o HTML que é renderizado pelo modelo.
     return HttpResponse(template.render(context, request))
+
+
+
+def main(request):
+    # Carrega o modelo.main.html
+    template = loader.get_template('main.html')
+    # Exibe o HTML que é renderizado pelo modelo.
+    return HttpResponse(template.render())
