@@ -3,7 +3,8 @@ from django.urls import path
 from . import views
 
 urlpatterns = [
-    
+
+    path('', views.main, name='main'),    
     # Adicionar URLs
     # Agora precisamos garantir que a URL aponte para 
     # a visualização correta, com como parâmetro./details/id
