@@ -1,22 +1,12 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Detalhes</title>
-</head>
-<body>
-    <h1>Modelo de Detalhes</h1>
+{% extends "master.html" %}
 
-    <p>Agora vamos adicionar uma página de Detalhes, 
-    <br>onde podemos listar mais detalhes sobre um membro específico.</p>
+{% block title %}
+    Detalhe sobre: <h1>{{mymembers.first_name}} {{mymembers.last_name}}</h1>
+{% endblock %}
 
-    <!-- Adicionando Python ao HTML -->
-    <h1>{{ mymembers.first_name }} {{ mymembers.last_name }}</h1>
-
-    <p>Número do telefone: {{ mymembers.phone_number }}</p>
-    <p>Membro desde: {{ mymembers.join_date }}</p>
-
-    <p>De volta a  <a href="/members/">Members</a></p>
-</body>
-</html>
+{% block content %}
+    <h1>{{ mymembers.first_name }}  {{ mymembers.last_name }}</h1>
+    <h3>Telefone: {{mymembers.phone_number}}</h3>
+    <h3>Membro desde: {{mymembers.join_date}}</h3>
+    <h3>Voltar para: <a href="/members/">Members</a></h3>
+{% endblock %}
