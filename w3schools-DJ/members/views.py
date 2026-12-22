@@ -42,9 +42,20 @@ def details(request, id):
     return HttpResponse(template.render(context, request))
 
 
-
 def main(request):
     # Carrega o modelo.main.html
     template = loader.get_template('main.html')
     # Exibe o HTML que é renderizado pelo modelo.
     return HttpResponse(template.render())
+
+
+def testing(request):
+    # Carrega o modelo.template.html
+    template = loader.get_template('template.html')
+    # Exibe o HTML que é renderizado pelo modelo.
+    
+    context = {
+        # cria uma lista de frutas
+        'frutas': ['Maçã', 'Banana', 'Cereja', 'Caju', 'Manga'],
+    }
+    return HttpResponse(template.render(context, request))
