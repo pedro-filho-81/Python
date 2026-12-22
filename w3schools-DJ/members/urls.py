@@ -4,6 +4,7 @@ from . import views
 
 urlpatterns = [
 
+    path('testing/', views.testing, name='testing'),
     path('', views.main, name='main'),    
     # Adicionar URLs
     # Agora precisamos garantir que a URL aponte para 
