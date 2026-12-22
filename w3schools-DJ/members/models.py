@@ -21,10 +21,11 @@ class Member(models.Model):
     # com a data e hora atual quando o membro é criado
     join_date = models.DateTimeField(auto_now_add=True, null=True, blank=True)
 
-# define o método __str__ para retornar uma representação legível do objeto Member
+    # define o método __str__ para retornar uma representação legível 
+    # do objeto Member para o usuário.
     def __str__(self):
         # retorna o nome completo do membro concatenando first_name e last_name
-        return f"{self.first_name} {self.last_name}"    
+        return f"{self.first_name} {self.last_name} {self.join_date}"    
 
 
 class Detail(models.Model):
