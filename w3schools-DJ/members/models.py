@@ -2,8 +2,10 @@ from django.db import models
 
 # cria a classe Member que representa um membro do site
 class Member(models.Model):
+
     '''Representa um membro do site com informações básicas 
     como nome, sobrenome, email e data de entrada.'''
+    
     # first_name, last_name são campos de texto com tamanho máximo de 255 caracteres
     first_name = models.CharField(max_length=255)
     last_name = models.CharField(max_length=255)
