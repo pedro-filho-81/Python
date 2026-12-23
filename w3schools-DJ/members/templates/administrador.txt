@@ -1,0 +1,26 @@
+    Django Admin
+
+É uma ferramenta ótima no Django, 
+é uma interface de usuário CRUD* 
+para os modelos que você registra nele!
+================================
+CRUD significa: 
+    Criar(Created), Ler(Read), 
+    Atualizar(Update), Excluir(Delete)
+===========================================
+    Primeiros Passos
+
+Ative o ambiente virtual, 
+    python manage.py runserver
+inicie o servidor navegando até a pasta 
+e digite na barra de endereços.
+    127.0.0.1:8000/admin/
+============================================
+Criar Usuário
+
+Para poder fazer login no aplicativo de administrador, 
+precisamos criar um usuário digitando:
+no prompt de comando,
+    python manage.py createsuperuser
+(com o ambiente virtual ativado):
+0===========================================
