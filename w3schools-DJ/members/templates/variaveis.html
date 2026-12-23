@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variáveis Django no HTML</title>
+</head>
+<body>
+    <h1>Variáveis Django no HTML</h1>
+
+    <!--cria a variável python firstname 
+    que vai exibir o valor do dicionario na função variaveis 
+    no arquivo views.py-->
+    <h2>Olá {{ firstname }}, como está voçê?</h2>
+    <p>Bem vindo a minha página variáveis Django no Html.</p>
+
+    <!-- Cria a variável python no próprio HTML com a palavra-chave with
+     a variável vai exibir o valor atribuido a ela -->
+    {% with firstname='Cleonice' %}
+        <!-- exibe Cleonice atribuido acima a variável firstname  -->
+        <h2>Olá {{ firstname }}, como está você.</h2>
+        <p>Bem vindo a minha página variáveis Django no Html.</p>
+    {% endwith %}
+</body>
+</html>
