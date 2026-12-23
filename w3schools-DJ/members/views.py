@@ -53,9 +53,19 @@ def testing(request):
     # Carrega o modelo.template.html
     template = loader.get_template('template.html')
     # Exibe o HTML que é renderizado pelo modelo.
-    
     context = {
         # cria uma lista de frutas
         'frutas': ['Maçã', 'Banana', 'Cereja', 'Caju', 'Manga'],
     }
     return HttpResponse(template.render(context, request))
+
+
+def variaveis(request):
+    # template recebe o arquivo variáveis.html obtino da pasta templates
+    # template = loader.get_template('variaveis.html')
+    # cria o dicionário context
+    context = {
+        # cria a chave firstname que recebe o valor Pedro Filho
+        'firstname': 'Pedro Filho'
+    }
+    return render(request, 'variaveis.html', context)
