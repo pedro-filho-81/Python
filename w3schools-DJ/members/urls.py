@@ -4,8 +4,16 @@ from . import views
 
 urlpatterns = [
 
+    # adiciona ao alpicativo members a função variaveis 
+    # que está no arquivo views.py
+    path('variaveis/', views.variaveis, name='variaveis'),
+    # adiciona ao alpicativo members a função testing 
+    # que está no arquivo views.py
     path('testing/', views.testing, name='testing'),
-    path('', views.main, name='main'),    
+    # adiciona ao alpicativo members a função members
+    # que está no arquivo views.py
+    path('', views.main, name='main'),
+
     # Adicionar URLs
     # Agora precisamos garantir que a URL aponte para 
     # a visualização correta, com como parâmetro./details/id
