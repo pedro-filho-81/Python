@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IS, NOT IS, WITH</title>
+</head>
+<body>
+    <H1>Operadores IS, NOT IS, WITH</H1>
+
+    <h2>O operador É IS</h2>
+    
+    <p>Verifique se dois objetos são iguais.</p>
+
+    <p>O operador <strong>==</strong> verifica os valores de dois objetos, mas o operador <strong>is</strong> verifica A identidade de dois objetos.
+    
+    <!-- Os dois objetos têm o mesmo valor, mas será que é o mesmo objeto? -->
+    
+    <p>
+    context = {<br>
+        'x': ['Maçã', 'Banana', 'Cereja'],<br>
+        'y': ['Maçã', 'Banana', 'Cereja'],<br>
+    }
+    </p>
+
+    <p>
+    { % if x is y % } <br>
+        < h1>SIM< /h1> <br>
+    { % else % } <br>
+        < h1>NÃO< /h1> <br>
+    { % endif % } <br>
+    </p>
+
+    <p>Os dois objetos têm o mesmo valor, <br>mas será que é o mesmo objeto?</p>
+
+    {% if x is y %}
+        <h1>SIM</h1>
+    {% else %}
+        <h1>NÃO</h1>
+    {% endif %}
+
+    <h2>A palavra-chave WITH</h2>
+
+    <p>Como dois objetos podem ser iguais?</p> 
+    
+    <p>
+        cria a variável var1 e var2 <br>
+        { % with var1=x var2=x % } <br>   
+        <br>
+        verifica se var1 é var2 se verdade <br>
+        { % if var1 is var2 % } <br>
+            < h1>SIM< /h1> exibe <br>
+        { % else % } se não <br>
+            < h1>NÃO< /h1> exibe <br>
+        { % endif % } <br>
+
+    { % endwith % } <br>
+
+    </p>
+    {% with var1=x var2=x %}    
+        
+        {% if var1 is var2 %}
+            <h1>SIM</h1>
+        {% else %}
+            <h1>NÃO</h1>
+        {% endif %}
+
+    {% endwith %}
+</body>
+</html>
