@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tags IF, ELIF, ELSE</title>
+</head>
+<body>
+    <H1>Tags IF, ELIF, ELSE</H1>
+    <h2>Instrução If</h2>
+    <p>Uma instrução <strong>(if)</strong> avalia uma variável e executa <br>um bloco de código se o valor for verdadeiro.</p>
+
+    {% if saudacoes == 1 %} <h1>Olá Mundo!</h1> {% endif %}
+
+    <h2>Instrução Elif</h2>
+
+    <p>A palavra-chave <strong>(elif)</strong> diz "se as condições anteriores <br>não fossem verdadeiras, então tente essa condição".</p>
+
+    {% if saudacoes == 1 %}
+        <h1>Olá Mundo!</h1>
+    {% elif saudacoes == 2 %}
+        <h1>Bem Vindo!</h1>
+    {% endif %}
+
+    <h2>Instrução Else</h2>
+
+    <p>A palavra-chave <strong>(else)</strong> capta qualquer coisa que não esteja <br>captada pelas condições anteriores <strong>(if e/ou elif)</strong>.</p>
+
+    {% if saudacoes == 1 %}
+        <h1>Olá Mundo!</h1>
+    {% elif saudacoes == 2 %}
+        <h1>Bem Vindo!</h1>
+    {% else %}
+        <h1>Até Logo!</h1>
+    {% endif %}
+    <br>
+    <hr>
+</body>
+</html>
