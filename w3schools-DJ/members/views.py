@@ -67,3 +67,11 @@ def variaveis(request):
         'firstname': 'Pedro Filho'
     }
     return render(request, 'variaveis.html', context)
+
+def testando(request):
+    context = {
+        'x': ['Maçã', 'Banana', 'Cereja'],
+        'y': ['Maçã', 'Banana', 'Cereja'],
+    }
+
+    return render(request, 'is_notis_with.html', context)
