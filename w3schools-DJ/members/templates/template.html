@@ -3,23 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>testando</title>
+    <title>Lista dos Membros</title>
 </head>
 <body>
-    <h1>Lista de frutas</h1>
+    <h1>Lista dos Membros</h1>
     
-    {% for fruta in frutas %}
+    {% for x in mymembers %}
         <ul>
-            <li>{{ fruta }}</li>
-        </ul>
+            <li>{{ x.first_name }}</li>
+        </ul> 
     {% endfor %}
     
-    
-    <p>Em views.py, você pode ver como é a variável fruits.</p>
-    <h2>Excluir membros</h2>
-    <p>Para excluir um membro, você pode selecionar um membro e escolher 
-    <br>a ação "Excluir membros selecionados" e 
-    <br>confirmar com "Sim, tenho certeza":</p>
-
+    <p>Em views.py você pode ver como importar e recuperar membros do banco de dados.</p>
 </body>
 </html>
