@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>And, Or, Not, In</title>
+</head>
+<body>
+    <h1>Os operadores And Or Not</h1>
+
+    <p>Em views.py, você pode ver como são as variáveis.</p>
+
+    <h2>O operador AND</h2>
+
+    <p>Operador AND, Para verificar se mais de uma condição é verdadeira.</p>
+
+    <p>se saudação igual a 1 e dia igual a sexta-feira</p>
+    <!-- se saudação igual a 1 e dia igual a sexta-feira -->
+    {% if saudacao == 1 and dia == 'Sexta-feira' %}
+        <!-- exiba olá fim de semana -->
+        <h2>Olá fim de semana</h2>
+    {% endif %}
+<hr>
+
+    <h2>O operador OR</h2>
+
+    <p>Operador OR, Para verificar se uma das condições é verdadeira.</p>
+    
+    <p>Se saudação igual a 1 ou saudação igual a cinco</p>    
+    
+    <!-- Se saudação igual a 1 ou saudação igual a cinco -->
+    {% if saudacao == 1 or saudacao == 5 %}
+        <!-- exiba -->
+        <h2>Olá mundo!</h2>
+    {% endif %}
+<hr>
+
+    <!-- OPERADORES E(AND) e OU(OR)  -->
+    <h2>Os operadores AND - OR</h2>
+
+    <p>Se saudação igual a 1 e dia igual a sexta-feira ou saudação igual a 5.</p>
+    <!-- Se saudação igual a 1 e dia igual a sexta-feira ou saudação igual a 5 -->
+    {% if saudacao == 1 and dia == 'sexta-feira' or saudacao == 5  %}
+        <!-- exiba -->
+        <h2>Olá, bom final de semana.</h2>
+    {% endif %}
+<hr>
+
+    <!-- O operador in -->
+    <h2>O operador IN</h2>
+
+    <p>Cria a lista de frutas.</p>
+    <!-- cria uma lista de frutas -->
+    {% frutas = ['Banana', 'Maçã', 'Manga', 'Abacaxi', 'Abacate'] %}
+    
+    <p>se banana está na lista frutas exiba Olá, se não exoba até logo</p>
+
+    <!-- se banana está na lista frutas -->
+    {% if 'Banana' in frutas %}
+        <!-- exiba -->
+        <h1>Olá</h1>
+    <!-- se não -->
+    {% else %}
+        <!-- exiba -->
+        <h1>Até logo!</h1>
+    {% endif %}
+<hr>
+
+    <!-- O operador NOT IN -->
+    <h2>O operador NOT IN</h2>
+
+    <p>Cria a lista frutas.</p>
+    <!-- cria uma lista de frutas -->
+    frutas = ['Banana', 'Maçã', 'Manga', 'Abacaxi', 'Abacate']
+    
+    
+    <p>Se banana não está na lista frutas exiba Olá, se não exiba até logo</p>
+
+    <!-- se banana não está na lista frutas -->
+    <p>{% if 'Banana' not in frutas %}</p>
+        <!-- exiba -->
+        <h1>Olá</h1>
+    <!-- se não -->
+    {% else %}
+        <!-- exiba -->
+        <h1>Até logo!</h1>
+    {% endif %}
+<hr>
+
+</body>
+</html>
