@@ -50,14 +50,11 @@ def main(request):
 
 
 def testing(request):
-    # Carrega o modelo.template.html
-    template = loader.get_template('template.html')
-    # Exibe o HTML que é renderizado pelo modelo.
+    mymembers = Member.objects.all().values()
     context = {
-        # cria uma lista de frutas
-        'frutas': ['Maçã', 'Banana', 'Cereja', 'Caju', 'Manga'],
+        'mymembers': mymembers,
     }
-    return HttpResponse(template.render(context, request))
+    return render(request, 'template.html', context)
 
 
 def variaveis(request):
@@ -66,6 +63,7 @@ def variaveis(request):
     # cria o dicionário context
     context = {
         # cria a chave firstname que recebe o valor Pedro Filho
+        # que vai aparecer no html
         'firstname': 'Pedro Filho'
     }
     return render(request, 'variaveis.html', context)
