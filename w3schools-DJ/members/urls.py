@@ -4,6 +4,7 @@ from . import views
 
 urlpatterns = [
 
+    path('testando/', views.testando, name='testando'),
     # adiciona ao alpicativo members a função variaveis 
     # que está no arquivo views.py
     path('variaveis/', views.variaveis, name='variaveis'),
